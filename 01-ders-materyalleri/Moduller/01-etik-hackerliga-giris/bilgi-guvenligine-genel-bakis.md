@@ -8,6 +8,8 @@
   * Hassas bilgilerin yanlış ellere geçmesi durumunda şu alanlarda büyük kayıplar yaşanabilir:
     * Finansal varlıklar, marka itibarı ve müşteri güveni.
 
+![Information Security](/Gorseller/001_information_security.png)
+
 ---
 
 ## Temel Kavramlar (Essential Terms)
