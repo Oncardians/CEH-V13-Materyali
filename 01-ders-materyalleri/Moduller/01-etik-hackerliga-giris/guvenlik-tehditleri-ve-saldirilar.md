@@ -9,8 +9,11 @@
 * 📝 **Tehdit (Threat):** Sisteme zarar verme potansiyeli taşıyan her türlü durum, eylem veya varlıktır.
 
 ### Tehdit Türleri (Types of Threats)
+![Information Security](/Gorseller/004_information_security.png)
 
 #### 1. Ağ Tehditleri (Network Threats)
+![Information Security](/Gorseller/005_information_security.png)
+
 * **Ağ (Network):** Cihazlar arasında veri alışverişinin gerçekleştiği iletişim kanallarıyla birbirine bağlı cihazlar bütünüdür.
 * Saldırgan iletişim kanalına sızarak aktarılan bilgileri çalabilir veya değiştirebilir.
 * **Örnekler:**
@@ -24,6 +27,8 @@
   * Bilgi toplama (**Information gathering**) ve ağ dinleme (**Sniffing**)
 
 #### 2. Sistem / İstemci Tehditleri (Host Threats)
+![Information Security](/Gorseller/006_information_security.png)
+
 * Doğrudan bir sistemdeki veya cihazdaki bilgilere erişim sağlamaya çalışan tehditlerdir.
 * **Örnekler:**
   * Parola saldırıları (**Password attacks**) ve yetkisiz erişim (**Unauthorized access**)
@@ -36,6 +41,8 @@
   * Fiziksel güvenlik tehditleri (**Physical security threats**)
 
 #### 3. Uygulama Tehditleri (Application Threats)
+![Information Security](/Gorseller/007_information_security.jpg)
+
 * Doğrudan uygulamanın kendi içinde var olan zafiyetlerin istismar edilmesidir.
 * Genellikle kötü kodlama pratiklerinden kaynaklanır (örneğin aceleyle yazılan programlarda giriş verilerinin doğrulanmaması – *lack of input validation*).
 * Tersine mühendislik (**reverse engineering**) veya deneme-yanılma yoluyla keşfedilebilirler; bakımı zor olan büyük kod tabanlarında daha fazla zafiyet bulunur.
@@ -51,6 +58,7 @@
 ---
 
 ## Güvenlik Saldırıları (Security Attacks)
+![Information Security](/Gorseller/008_information_security.jpg)
 
 * Diğer adıyla **Siber Saldırı (Cyber Attack)** olarak bilinir.
 * Bir sisteme veya ağa yetkisiz erişim sağlama girişimidir; bir tehdidin gerçeğe dönüşmesidir.
@@ -100,6 +108,7 @@
 ---
 
 ## Saldırı Vektörleri (Attack Vectors)
+![Information Security](/Gorseller/009_information_security.jpg)
 
 * **Saldırı Vektörü (Attack Vector):** Saldırganların sistemlere ve ağlara zararlı yük (**payload**) ulaştırmak için kullandığı yöntem veya yoldur.
 * **Bulut Bilişim Tehditleri (Cloud Computing Threats):** Veri ihlali ve veri kaybı gibi riskler.
@@ -186,6 +195,7 @@
 * 💡 Bu tür güvenlik açıklarını tespit etmek için birçok çevrimiçi tarama aracı (**online scanning tools**) mevcuttur.
 
 ## Modern Çağ Bilgi Savaşı (Modern Age Information Warfare)
+![Information Security](/Gorseller/010_information_security.png)
 
 * Bir rakibe karşı rekabet avantajı elde etmek amacıyla bilgi ve iletişim teknolojilerinin kullanılmasıdır.
 * **Kullanılan Dijital Silahlar (Weapons):**
