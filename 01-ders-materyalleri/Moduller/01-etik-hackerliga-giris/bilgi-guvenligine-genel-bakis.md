@@ -170,6 +170,7 @@
   * Alıcı tarafın, mesajı aldığını inkar edememesi.
 * 💡 **Kontroller (Controls):**
   * Dijital imzalar (**Digital signatures**)
+  * ![Information Security](/Gorseller/non-repudiation.png)
   * Kayıt tutma / Günlükleme (**Logging**)
 
 ---
