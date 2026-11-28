@@ -13,7 +13,7 @@
 ---
 
 ## Temel Kavramlar (Essential Terms)
-
+![Information Security](/Gorseller/002_security_terms.jpg)
 ### Hack Değeri (Hack Value)
 
 * Saldırganların bir hedefin saldırıya değer veya ilgi çekici olup olmadığına dair yaptığı değerlendirmedir.
