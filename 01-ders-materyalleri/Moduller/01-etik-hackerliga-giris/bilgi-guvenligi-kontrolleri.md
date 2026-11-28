@@ -1,6 +1,7 @@
 # Bilgi Güvenliği Kontrollerine Genel Bakış (Information Security Controls Overview)
 
 ## Bilgi Güvencesi (Information Assurance - IA)
+![Information Security](/Gorseller/011_information_security.jpg)
 
 * Bilginin kullanımı, depolanması, işlenmesi ve aktarımı sırasında şu temel ilkelerin korunması sürecidir:
   * **Bütünlük (Integrity):** Verinin A noktasından B noktasına giderken müdahaleye uğramaması (örneğin fiziksel erişimin kısıtlanması).
@@ -21,7 +22,7 @@
 ---
 
 ## Kontrol Türleri (Types of Control)
-
+![Information Security](/Gorseller/012_information_security.jpg)
 ### Türüne Göre Kontroller (By Type)
 * **Fiziksel Kontroller (Physical Controls):** Çitler, kapılar, kilitler ve yangın söndürücüler gibi somut güvenlik önlemleri.
 * **Teknik Kontroller (Technical / Logical Controls):** Mantıksal kontroller olarak da bilinir (örneğin güvenlik belirteçleri/**security tokens**, şifreleme, güvenlik duvarları).
@@ -35,7 +36,7 @@
 ---
 
 ## Bilgi Güvenliği Yönetim Programı ve Mimarisi
-
+![Information Security](/Gorseller/013_information_security.jpg)
 ### Bilgi Güvenliği Yönetim Programı (Information Security Management Program)
 * Kurumun hassas bilgilerini korumak için yürüttüğü tüm faaliyetler bütünüdür.
 * **Kapsamı:** Güvenlik politikaları, kurallar, standartlar, iş dayanıklılığı (**business resilience**), eğitim ve farkındalık, güvenlik metrikleri ve raporlama.
@@ -57,7 +58,7 @@
 ---
 
 ## Derinlemesine Savunma (Defense in Depth)
-
+![Information Security](/Gorseller/014_information_security.jpg)
 * 📝 Koruma sağlamak için birden fazla güvenlik katmanının bir arada kullanılmasıdır *(bir kule savunma oyunu / tower defense mantığı gibi düşünülebilir)*.
 * Bir güvenlik kontrolü başarısız olduğunda veya bir zafiyet istismar edildiğinde yedeklilik (**redundancy**) ve ek koruma sağlar.
 
