@@ -1,4 +1,5 @@
 # Olay Yönetimi (Incident Management)
+![Information Security](/Gorseller/025_incident_management.jpg)
 
 * 📝 Güvenlik olaylarını tanımlama, önceliklendirme ve çözme sürecidir.
 * **Temel Hedef:** Sistemi normal çalışma düzenine geri döndürmek ve olası riskleri önlemek için uyarı mekanizmalarını (**alerts**) tetiklemektir.
@@ -59,6 +60,7 @@
 ---
 
 ## Güvenlik Olayları ve Bilgi Yönetimi (Security Incident and Event Management - SIEM)
+![Information Security](/Gorseller/026_incident_management.jpg)
 
 * Ağ donanımları ve uygulamalar tarafından üretilen güvenlik uyarılarının gerçek zamanlı (**real-time**) analizini sağlar.
 * Güvenlik Operasyon Merkezi'nin (**SOC**) işlevlerini yerine getirmesine yardımcı olur.
@@ -85,7 +87,7 @@
 ---
 
 ## Güvenlik Ekipleri (Security Teams)
-
+![Information Security](/Gorseller/027_incident_management.jpg)
 ### Güvenlik Operasyon Merkezi (Security Operations Center - SOC)
 * Kurum içindeki merkezi güvenlik birimidir.
 * Kurumun güvenlik duruşunu (**security posture**) sürekli olarak izler ve iyileştirir.
