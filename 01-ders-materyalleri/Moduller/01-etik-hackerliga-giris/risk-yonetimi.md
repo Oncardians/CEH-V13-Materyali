@@ -1,4 +1,5 @@
 # Risk Yönetimi (Risk Management)
+![Information Security](/Gorseller/015_risk_management.jpg)
 
 * Olası riskleri tanımlama, değerlendirme ve bunlara karşı harekete geçme şeklindeki kesintisiz (sürekli) süreçtir.
 * ❗📝 Risk yönetimi kontrolleri riskleri azaltır ancak hiç kimse tüm riskleri tamamen ortadan kaldıramaz; hiçbir sistem %100 risksiz değildir.
@@ -41,7 +42,6 @@
 ---
 
 ## Risk Seviyesi ve Risk Matrisi (Level of Risk & Risk Matrix)
-
 ### Risk Seviyesi (Level of Risk)
 * Değerlendirme yapmak amacıyla olayların olası sonuçlarına göre tanımlanır.
 * **Risk Seviyesi Denklemi:** `Sonuç (Consequence) x Olasılık (Likelihood)`
@@ -55,11 +55,12 @@
 ### Risk Matrisi (Risk Matrix)
 * Risk olasılıklarını ve sonuçlarını görselleştirmek için kullanılır.
 * Risk analizinde en sık kullanılan yöntemdir.
+* ![Information Security](/Gorseller/risk-matrix.png)
 
 ---
 
 ## Risk Değerlendirmesi (Risk Assessment)
-
+![Information Security](/Gorseller/017_risk_management.jpg)
 * 📝 Riskleri, ciddiyet (**severity**) ve gerçekleşme olasılığına (**likelihood of occurrence**) göre önceliklendirir.
 * 📝 İşletmeye olan etkisine göre tehditlerin analizini içerir.
 * **Örnek:** **HIPAA** güvenlik riski değerlendirme aracı; HIPAA kurallarında tanımlanan şu alanlara ilişkin riskleri değerlendirmek için kullanılır:
@@ -71,7 +72,7 @@
 ---
 
 ## Risk Yönetimi Hedefleri (Risk Management Objectives)
-
+![Information Security](/Gorseller/018_risk_management.jpg)
 1. Olası riskleri tanımlamak (**Identify the potential risks**).
 2. Bu risklerin olası etkilerini belirlemek (**Identify the impacts of those risks**).
 3. Risk yönetimi stratejisi ve planı oluşturmak (**Create risk management strategy and plan**).
@@ -83,6 +84,7 @@
 ---
 
 ## Risk Yönetimi Aşamaları (Risk Management Phases)
+![Information Security](/Gorseller/019_risk_management.jpg)
 
 ### 1. 📝 Tanımlama (Identification)
 * **Temel Sorular:** Ne? Neden? Sonuçları nelerdir? (*What? Why? Consequences?*)
@@ -106,7 +108,7 @@
 ---
 
 ## Risk Yanıtları (Risk Responses)
-
+![Information Security](/Gorseller/020_risk_management.jpg)
 * 📝 **5 temel risk yanıtı şunlardır:** Kaçınma (**Avoid**) • Azaltma (**Mitigate**) • Devretme (**Transfer**) • Kabullenme (**Accept**) • Paylaşma (**Share**)
 
 ### 1. Kaçınma (Avoid)
@@ -128,7 +130,7 @@
 ---
 
 ## İş Sürekliliği ve Felaket Kurtarma (Business Continuity and Disaster Recovery - BCDR)
-
+![Information Security](/Gorseller/021_risk_management.jpg)
 ### Risk Değerlendirmesi (Risk Assessment)
 * Risk analizi ve iş etki analizinin (**Business Impact Analysis**) hazırlanması sürecidir. *(Ayrıca bkz. Risk Değerlendirmesi)*
 * **Örnek:** Felaket kurtarma risk değerlendirmesi (**Disaster recovery risk assessment**);
@@ -153,7 +155,7 @@
 ---
 
 ## Finansal Risk Metrikleri ve Hesaplamalar
-
+![Information Security](/Gorseller/022_risk_management.jpg)
 ### Yıllık Beklenen Kayıp (Annualized Loss Expectancy - ALE)
 * Bir risk nedeniyle ortaya çıkan kaybın yıllık maliyetidir.
 * Risk analizinde ve iş etki analizinde (**BIA**) sıklıkla kullanılır.
@@ -184,7 +186,7 @@
 ---
 
 ## Tehdit Modelleme (Threat Modeling)
-
+![Information Security](/Gorseller/023_risk_management.jpg)
 * Bir uygulamanın ne kadar güvenli olduğunu görmek amacıyla yapılan değerlendirme sürecidir:
   * Tehditleri tanımlar (örneğin **OWASP Top 10** listesi kılavuz olarak kullanılabilir).
   * Uygulama zafiyetlerini keşfeder.
@@ -202,7 +204,7 @@
 ---
 
 ## Güvenlik Geliştirme Yaşam Döngüsü (Security Development Lifecycle - SDL)
-
+![Information Security](/Gorseller/024_risk_management.jpg)
 * Microsoft tarafından geliştirilen kılavuzlar, en iyi uygulamalar (**best practices**), araçlar ve süreçler bütünüdür.
 * Her bir aşamasında farklı güvenlik aksiyonlarının alındığı evrelerden oluşur:
 
