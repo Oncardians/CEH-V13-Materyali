@@ -1,1 +1,0 @@
-# Kimlik ve Erişim Yönetimi (Identity and Access Management - IAM)
