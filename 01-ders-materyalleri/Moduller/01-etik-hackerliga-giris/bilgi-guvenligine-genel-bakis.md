@@ -113,6 +113,7 @@
   * Çok sayıda makineye bulaşarak zombi bilgisayar ağları (**botnet**) oluşturmak.
 
 ## CIA Üçlüsü (CIA Triad)
+<img width="1511" height="850" alt="image" src="https://github.com/user-attachments/assets/8a4b8d20-fef8-4b3c-9ec2-547d47701a6d" />
 
 * Diğer adıyla **Bilgi Güvenliğinin Üç Temel İlkesi** (Three Principles of Information Security) olarak bilinir.
 * Bilgi güvenliğinin kalbi (ana odağı) olarak yaygın şekilde kabul edilir.
@@ -174,7 +175,7 @@
 ---
 
 ## İşlevsellik, Kullanılabilirlik ve Güvenlik Üçgeni (Functionality, Usability, Security Triangle)
-
+![Information Security](/Gorseller/003_functionality-usability-security-triangle.png) 
 ### Bileşenleri (Components)
 
 * **İşlevsellik (Functionality):** Sistemin sunduğu özellikler ve yeteneklerdir.
