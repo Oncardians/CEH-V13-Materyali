@@ -1,6 +1,7 @@
 # Ağ Güvenliği (Network Security)
 
 ## Ağ Güvenliği Kontrolleri (Network Security Controls)
+![Information Security](/Gorseller/028_network_security.jpg)
 
 * Şunları içerir: Erişim kontrolü (**Access control**), Kimlik tanımlama (**Identification**), Kimlik doğrulama (**Authentication**), Yetkilendirme (**Authorization**), Hesap verebilirlik / Kayıt tutma (**Accounting**), Kriptografi (**Cryptography**) ve Güvenlik Politikası (**Security Policy**).
 
@@ -27,6 +28,7 @@
 ---
 
 ## Ağ Güvenliği Bölümlemesi (Network Security Zoning)
+![Information Security](/Gorseller/029_network_security.jpg)
 
 * Ağların verimli bir şekilde yönetilebilmesi için gruplandırılmasıdır.
 * Her ağda, güvenlik duvarı (**firewall**) gibi davranan ve trafiği kontrol eden yazılımlara sahip fiziksel yönlendiriciler (**routers**) bulunur. Ancak her ağı tek tek yönetmek zor olduğundan, benzer ağları bölgeler (**zones**) halinde gruplayıp kuralları o bölgeye uygulamak en iyi yöntemdir.
